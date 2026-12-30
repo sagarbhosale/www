@@ -127,12 +127,12 @@
   const SDUI_MODES = {
     native: {
       nodes: [
-        'Telephony & Google Families',
+        'Telephony & Family Services',
         'Server-Driven Schema',
         'SwiftUI / UIKit Native Host',
         'Call Forwarding & Family Sharing'
       ],
-      note: 'Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity \u2014 integrating with Google\u2019s Telephony Platform for multi-number Call Forwarding and the Google Families platform for Family Location Sharing.'
+      note: 'Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity \u2014 integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.'
     },
     web: {
       nodes: [
@@ -167,7 +167,7 @@
   const EXP_DATA = {
     offers: {
       title: 'Offer Placement & Framing',
-      copy: 'Evaluated how promotional offer modules rendered on the Google Fi homepage impacted engagement and eligibility discovery across iOS and Android cohorts.'
+      copy: 'Evaluated how promotional offer modules rendered on the app homepage impacted engagement and eligibility discovery across iOS and Android cohorts.'
     },
     referrals: {
       title: 'Referral Entry Points',

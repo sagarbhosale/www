@@ -183,7 +183,7 @@
                 </div>
                 <h3 class="demo-title" id="eng-1-title">Server-Driven Native &amp; In-App Web UI Flows</h3>
                 <p class="demo-copy">
-                  Architected both <strong>in-app web flows</strong> (onboarding new Google Fi members across iOS, Android, and Web) and <strong>native iOS server-driven flows</strong> &mdash; including <strong>Conditional Call Forwarding</strong> on <strong>Google&rsquo;s Telephony Platform</strong> (uniquely ringing multiple forwarding numbers simultaneously) and <strong>Families Location Sharing</strong> on the <strong>Google Families platform</strong>.
+                  Architected both <strong>in-app web flows</strong> (onboarding new members across iOS, Android, and Web) and <strong>native iOS server-driven flows</strong> &mdash; including <strong>Conditional Call Forwarding</strong> on a <strong>carrier telephony platform</strong> (uniquely ringing multiple forwarding numbers simultaneously) and <strong>Families Location Sharing</strong> on a <strong>shared family-group platform</strong>.
                 </p>
               </div>
 
@@ -197,7 +197,7 @@
               <div class="arch-flow" id="sdui-arch-flow" aria-label="Architecture flow">
                 <div class="arch-node">
                   <span class="arch-node-k">Backend</span>
-                  <span class="arch-node-v" id="arch-n1">Telephony &amp; Google Families</span>
+                  <span class="arch-node-v" id="arch-n1">Telephony &amp; Family Services</span>
                 </div>
                 <span class="arch-arrow" aria-hidden="true">&rarr;</span>
                 <div class="arch-node">
@@ -216,7 +216,7 @@
                 </div>
               </div>
               <p class="eng-note" id="sdui-arch-note">
-                Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity &mdash; integrating with Google&rsquo;s Telephony Platform for multi-number Call Forwarding and the Google Families platform for Family Location Sharing.
+                Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity &mdash; integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.
               </p>
             </div>
           </article>
@@ -259,7 +259,7 @@
             </div>
           </article>
 
-          <!-- 03: A/B Experiments on Google Fi -->
+          <!-- 03: Cross-Platform A/B Experiments -->
           <article class="eng-card reveal" aria-labelledby="eng-3-title">
             <div>
               <div class="demo-header-row">
@@ -268,7 +268,7 @@
               </div>
               <h3 class="demo-title" id="eng-3-title">Cross-Platform A/B Experiments</h3>
               <p class="demo-copy">
-                Ran controlled <strong>A/B experiments on Google Fi</strong> (iOS &amp; Android) measuring user behavior and conversion impact across <strong>offers</strong>, <strong>referrals</strong>, and <strong>dynamic content ordering</strong> on the homepage.
+                Ran controlled <strong>cross-platform A/B experiments</strong> (iOS &amp; Android) measuring user behavior and conversion impact across <strong>offers</strong>, <strong>referrals</strong>, and <strong>dynamic content ordering</strong> on the homepage.
               </p>
             </div>
 
@@ -281,7 +281,7 @@
               <div class="eng-exp-box" id="exp-detail-box">
                 <div class="eng-exp-title" id="exp-detail-title">Offer Placement &amp; Framing</div>
                 <p class="eng-exp-copy" id="exp-detail-copy">
-                  Evaluated how promotional offer modules rendered on the Google Fi homepage impacted engagement and eligibility discovery across iOS and Android cohorts.
+                  Evaluated how promotional offer modules rendered on the app homepage impacted engagement and eligibility discovery across iOS and Android cohorts.
                 </p>
               </div>
             </div>
@@ -297,7 +297,7 @@
                 </div>
                 <h3 class="demo-title" id="eng-4-title">Startup Latency &amp; Deferred RPC Architecture</h3>
                 <p class="demo-copy">
-                  One of the biggest startup bottlenecks in modern mobile apps is blocking initial render on too many backend RPCs. On Google Fi, I helped decouple critical first-paint data from <strong>deferred RPCs</strong> &mdash; allowing the app to launch and become interactive immediately while slower secondary responses hydrate progressively in the background.
+                  One of the biggest startup bottlenecks in modern mobile apps is blocking initial render on too many backend RPCs. Decoupling critical first-paint data from <strong>deferred RPCs</strong> allows the app to launch and become interactive immediately while slower secondary responses hydrate progressively in the background.
                 </p>
               </div>
 
