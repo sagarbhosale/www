@@ -286,6 +286,54 @@
               </div>
             </div>
           </article>
+
+          <!-- 04: Startup Latency & Deferred RPC Architecture -->
+          <article class="eng-card eng-card-wide reveal" aria-labelledby="eng-4-title">
+            <div class="eng-card-head">
+              <div>
+                <div class="demo-header-row" style="justify-content: flex-start; gap: 10px; margin-bottom: 10px;">
+                  <span class="demo-index">04</span>
+                  <span class="demo-tag">Startup Performance</span>
+                </div>
+                <h3 class="demo-title" id="eng-4-title">Startup Latency &amp; Deferred RPC Architecture</h3>
+                <p class="demo-copy">
+                  One of the biggest startup bottlenecks in modern mobile apps is blocking initial render on too many backend RPCs. On Google Fi, I helped decouple critical first-paint data from <strong>deferred RPCs</strong> &mdash; allowing the app to launch and become interactive immediately while slower secondary responses hydrate progressively in the background.
+                </p>
+              </div>
+
+              <div class="segmented" role="tablist" aria-label="Startup RPC architecture comparison">
+                <button type="button" class="seg-btn" role="tab" data-rpc-tab="deferred" aria-selected="true">Deferred RPCs</button>
+                <button type="button" class="seg-btn" role="tab" data-rpc-tab="blocking" aria-selected="false">Blocking Startup</button>
+              </div>
+            </div>
+
+            <div class="eng-panel" id="rpc-arch-panel">
+              <div class="arch-flow" aria-label="Startup RPC flow">
+                <div class="arch-node">
+                  <span class="arch-node-k">Stage 1</span>
+                  <span class="arch-node-v" id="rpc-n1">App Launch + Cached Shell</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">Stage 2</span>
+                  <span class="arch-node-v" id="rpc-n2">Critical-Path First Paint</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">Stage 3</span>
+                  <span class="arch-node-v" id="rpc-n3">Deferred RPCs (Async)</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">Stage 4</span>
+                  <span class="arch-node-v" id="rpc-n4">Progressive UI Hydration</span>
+                </div>
+              </div>
+              <p class="eng-note" id="rpc-arch-note">
+                Separating must-have launch state from slower secondary RPCs eliminates tail-latency stalls at startup while preserving smooth, non-janky updates as responses arrive.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -325,6 +373,7 @@
               <li><strong>Billing Tab &amp; AI Status Overview:</strong> Built the Billing tab allowing users to explore billing history alongside an AI overview of their current billing status. <a class="ext-link" href="https://www.phonearena.com/news/google-fi-is-using-ai-to-explain-your-bills-now-but-there-warning_id174560" target="_blank" rel="noopener noreferrer">PhoneArena &nearr;</a></li>
               <li><strong>Homepage A/B Experimentation:</strong> Ran cross-platform (iOS and Android) A/B experiments studying user behavior across rendered homepage layouts.</li>
               <li><strong>Bug &amp; Interrupt Triage Automation:</strong> Built AI-assisted triage tools referencing team documentation to accelerate customer bug and on-call interrupt resolution.</li>
+              <li><strong>Startup Latency &amp; Deferred RPCs:</strong> Improved app launch responsiveness by deferring slow, non-critical RPCs so the UI renders immediately while secondary responses hydrate progressively.</li>
               <li><strong>iOS &amp; Xcode Migrations:</strong> Served as the go-to engineer for app-wide platform migrations including iOS SDK and Xcode version upgrades.</li>
             </ul>
             <div class="chip-row">

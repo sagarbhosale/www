@@ -188,4 +188,49 @@
       if (expCopy) expCopy.textContent = item.copy;
     });
   });
+
+  /* ------------------------------------------------------------------------
+     04: Startup Latency & Deferred RPC Switcher
+     ------------------------------------------------------------------------ */
+  const rpcTabs = Array.from(document.querySelectorAll('[data-rpc-tab]'));
+  const rpcNodes = [
+    document.getElementById('rpc-n1'),
+    document.getElementById('rpc-n2'),
+    document.getElementById('rpc-n3'),
+    document.getElementById('rpc-n4')
+  ];
+  const rpcNote = document.getElementById('rpc-arch-note');
+
+  const RPC_MODES = {
+    deferred: {
+      nodes: [
+        'App Launch + Cached Shell',
+        'Critical-Path First Paint',
+        'Deferred RPCs (Async)',
+        'Progressive UI Hydration'
+      ],
+      note: 'Separating must-have launch state from slower secondary RPCs eliminates tail-latency stalls at startup while preserving smooth, non-janky updates as responses arrive.'
+    },
+    blocking: {
+      nodes: [
+        'App Launch',
+        'Fan-Out Multiple RPCs',
+        'Slowest RPC Bottleneck',
+        'Delayed First Paint'
+      ],
+      note: 'Waiting on every backend RPC before rendering ties cold-start latency to the slowest downstream dependency, leaving users on a loading state.'
+    }
+  };
+
+  rpcTabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const mode = RPC_MODES[btn.dataset.rpcTab];
+      if (!mode) return;
+      rpcTabs.forEach((b) => b.setAttribute('aria-selected', String(b === btn)));
+      rpcNodes.forEach((el, i) => {
+        if (el) el.textContent = mode.nodes[i];
+      });
+      if (rpcNote) rpcNote.textContent = mode.note;
+    });
+  });
 })();
