@@ -24,7 +24,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -79,7 +79,7 @@
         <div class="hero-inner">
           <div class="hero-eyebrow">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Senior iOS &amp; Product UI Engineer &middot; Relocating to Santa Clara, CA</span>
+            <span>Senior iOS &amp; Product UI Engineer &middot; Relocating to Santa Clara, CA (SF Bay Area)</span>
           </div>
 
           <h1>
@@ -216,7 +216,7 @@
                 </div>
               </div>
               <p class="eng-note" id="sdui-arch-note">
-                Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity &mdash; integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.
+                Native server-driven screens backed by typed <code>Codable</code> schemas deliver full iOS ergonomics and VoiceOver fidelity &mdash; integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.
               </p>
             </div>
           </article>
@@ -230,7 +230,7 @@
               </div>
               <h3 class="demo-title" id="eng-2-title">Custom Interactive Map &amp; Overlay UI</h3>
               <p class="demo-copy">
-                Moving beyond standard <code>UITableView</code> and <code>UICollectionView</code> screens &mdash; engineered the <strong>Families Location Sharing</strong> view with a modern <strong>Map UI and interactive overlays</strong>, coordinating live annotations, floating controls, and gesture handling.
+                Moving beyond standard <code>UITableView</code> and <code>UICollectionView</code> screens &mdash; engineered the <strong>Families Location Sharing</strong> view with a modern <code>MapKit</code>-style <strong>Map UI and interactive overlays</strong>, coordinating live annotations, floating controls, and gesture-safe hit testing.
               </p>
             </div>
 
@@ -297,7 +297,7 @@
                 </div>
                 <h3 class="demo-title" id="eng-4-title">Startup Latency &amp; Deferred RPC Architecture</h3>
                 <p class="demo-copy">
-                  One of the biggest startup bottlenecks in modern mobile apps is blocking initial render on too many backend RPCs. Decoupling critical first-paint data from <strong>deferred RPCs</strong> allows the app to launch and become interactive immediately while slower secondary responses hydrate progressively in the background.
+                  One of the biggest startup bottlenecks in modern mobile apps is blocking initial render on too many backend RPCs. Decoupling critical first-paint data from <strong>deferred RPCs</strong> using Swift <code>async/await</code> allows the app to launch and become interactive immediately while slower secondary responses hydrate progressively in the background.
                 </p>
               </div>
 
@@ -372,8 +372,8 @@
               <li><strong>App-Wide UI &amp; Server-Driven Flows:</strong> Built shareable native components and server-driven UI flows across the entire app, plus implemented Dark Mode app-wide.</li>
               <li><strong>Billing Tab &amp; AI Status Overview:</strong> Built the Billing tab allowing users to explore billing history alongside an AI overview of their current billing status. <a class="ext-link" href="https://www.phonearena.com/news/google-fi-is-using-ai-to-explain-your-bills-now-but-there-warning_id174560" target="_blank" rel="noopener noreferrer">PhoneArena &nearr;</a></li>
               <li><strong>Homepage A/B Experimentation:</strong> Ran cross-platform (iOS and Android) A/B experiments studying user behavior across rendered homepage layouts.</li>
-              <li><strong>Bug &amp; Interrupt Triage Automation:</strong> Built AI-assisted triage tools referencing team documentation to accelerate customer bug and on-call interrupt resolution.</li>
-              <li><strong>Startup Latency &amp; Deferred RPCs:</strong> Improved app launch responsiveness by deferring slow, non-critical RPCs so the UI renders immediately while secondary responses hydrate progressively.</li>
+              <li><strong>Bug &amp; Interrupt Triage Automation:</strong> Built AI-assisted triage tools referencing team documentation, cutting interrupt resolution time by ~80% (10 min to 1&ndash;2 min) across a 5-engineer team (~10+ hrs reclaimed weekly).</li>
+              <li><strong>Startup Latency &amp; Deferred RPCs:</strong> Improved app launch responsiveness by deferring slow, non-critical RPCs so core UI renders immediately while secondary responses hydrate progressively.</li>
               <li><strong>iOS &amp; Xcode Migrations:</strong> Served as the go-to engineer for app-wide platform migrations including iOS SDK and Xcode version upgrades.</li>
             </ul>
             <div class="chip-row">
@@ -539,7 +539,7 @@
       <div class="footer-inner">
         <div>
           <h2 class="footer-heading">Let&rsquo;s build something thoughtful.</h2>
-          <p class="footer-sub">Open to Senior iOS &amp; Product UI Engineering roles &middot; Relocating to Santa Clara, CA.</p>
+          <p class="footer-sub">Open to Senior &amp; Staff iOS / Product UI roles &middot; Relocating to Santa Clara, CA (SF Bay Area).</p>
         </div>
 
         <div class="footer-links">
@@ -558,6 +558,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

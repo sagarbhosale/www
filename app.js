@@ -128,20 +128,20 @@
     native: {
       nodes: [
         'Telephony & Family Services',
-        'Server-Driven Schema',
+        'Typed Codable Schema',
         'SwiftUI / UIKit Native Host',
         'Call Forwarding & Family Sharing'
       ],
-      note: 'Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity \u2014 integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.'
+      note: 'Native server-driven screens backed by typed Codable schemas deliver full iOS ergonomics and VoiceOver fidelity \u2014 integrating with carrier telephony services for multi-number Call Forwarding and family-group services for Family Location Sharing.'
     },
     web: {
       nodes: [
         'Onboarding Service',
         'Shared Web Flow',
-        'Bridged WKWebView Shell',
+        'WKWebView + Bridge',
         'New Member Onboarding'
       ],
-      note: 'In-app web flows enable rapid cross-platform iteration for new member onboarding across iOS, Android, and Web while preserving native navigation and session handoff.'
+      note: 'In-app web flows bridged via WKScriptMessageHandler enable rapid cross-platform iteration for new member onboarding across iOS, Android, and Web while preserving native navigation and session handoff.'
     }
   };
 
