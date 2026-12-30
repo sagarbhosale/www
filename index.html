@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sagar Bhosale — Senior iOS &amp; Product UI Engineer</title>
+  <meta name="description" content="Senior iOS & Product UI Engineer with 11+ years of experience (9 years at Google across Google Fi, Google Maps, and YouTube Premium). Native Swift/SwiftUI/UIKit craft, Server-Driven UI, interactive prototyping, and accessibility." />
+  <meta name="author" content="Sagar Bhosale" />
+  <meta name="theme-color" content="#09090b" id="meta-theme-color" />
+  <meta property="og:title" content="Sagar Bhosale — Senior iOS &amp; Product UI Engineer" />
+  <meta property="og:description" content="Interactive iOS-inspired UI craft demos, public-safe impact across Google Fi, Google Maps, and YouTube Premium, and resume." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Prevent theme flash before first paint (Dark mode default) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('sb-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#09090b' : '#fbfbfd');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap" id="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Sagar Bhosale home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span>Sagar Bhosale</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#engineering">Engineering</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#principles">How I Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          role="switch"
+          aria-checked="true"
+          aria-label="Toggle dark mode"
+          title="Switch Light / Dark theme"
+        >
+          <span class="theme-thumb" aria-hidden="true"></span>
+          <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path d="M12 2.5v2M12 19.5v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2.5 12h2M19.5 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.6 8.6 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================================================================
+         Hero
+         ================================================================ -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Senior iOS &amp; Product UI Engineer &middot; Relocating to Santa Clara, CA</span>
+          </div>
+
+          <h1>
+            Native interfaces<br />
+            <span class="muted">built to be felt.</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>11+ years crafting user-facing products</strong> &mdash; including 9 years at Google across <strong>Google Fi, Google Maps, and YouTube Premium</strong>. I partner closely with UX designers and PMs to turn ideas into tactile Swift, SwiftUI, UIKit, and Server-Driven UI experiences that stay accessible and fast by default.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="./Sagar_Bhosale_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <path d="M14 2v6h6M8 13h8M8 17h5"></path>
+              </svg>
+              <span>Resume PDF</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8"></path>
+              </svg>
+            </a>
+
+            <a class="btn btn-glass" href="https://www.linkedin.com/in/sagarbhosale" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a class="btn btn-glass" href="mailto:sagarbhosale019@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>sagarbhosale019@gmail.com</span>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-glass btn-icon"
+              id="copy-email-hero"
+              data-copy-email
+              aria-label="Copy email address"
+              title="Copy email address"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-facts" aria-label="Career summary">
+            <div>
+              <div class="fact-value tabular">11+ years</div>
+              <div class="fact-label">Product UI &amp; mobile engineering</div>
+            </div>
+            <div>
+              <div class="fact-value tabular">9 years</div>
+              <div class="fact-label">Google &middot; Fi, Maps &amp; YouTube</div>
+            </div>
+            <div>
+              <div class="fact-value tabular">3 years</div>
+              <div class="fact-label">Ericsson MediaRoom &middot; Santa Clara</div>
+            </div>
+            <div>
+              <div class="fact-value">CMU M.S.</div>
+              <div class="fact-label">Software Management &middot; 2014</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         iOS Engineering & Architecture
+         ================================================================ -->
+    <section class="section" id="engineering" aria-labelledby="engineering-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">01 &middot; iOS Engineering &amp; Architecture</div>
+            <h2 class="section-title" id="engineering-title">Systems shipped in production.</h2>
+            <p class="section-desc">
+              Core architectural areas from my work as a Senior iOS Engineer &mdash; spanning server-driven native and in-app web flows, custom map overlays, and cross-platform experimentation.
+            </p>
+          </div>
+        </div>
+
+        <div class="eng-grid">
+          <!-- 01: Server-Driven UI Flows -->
+          <article class="eng-card eng-card-wide reveal" aria-labelledby="eng-1-title">
+            <div class="eng-card-head">
+              <div>
+                <div class="demo-header-row" style="justify-content: flex-start; gap: 10px; margin-bottom: 10px;">
+                  <span class="demo-index">01</span>
+                  <span class="demo-tag">Server-Driven UI</span>
+                </div>
+                <h3 class="demo-title" id="eng-1-title">Server-Driven Native &amp; In-App Web UI Flows</h3>
+                <p class="demo-copy">
+                  Architected both <strong>in-app web flows</strong> (onboarding new Google Fi members across iOS, Android, and Web) and <strong>native iOS server-driven flows</strong> &mdash; including <strong>Conditional Call Forwarding</strong> on <strong>Google&rsquo;s Telephony Platform</strong> (uniquely ringing multiple forwarding numbers simultaneously) and <strong>Families Location Sharing</strong> on the <strong>Google Families platform</strong>.
+                </p>
+              </div>
+
+              <div class="segmented" role="tablist" aria-label="Server-driven flow architecture">
+                <button type="button" class="seg-btn" role="tab" data-sdui-tab="native" aria-selected="true">Native iOS Flows</button>
+                <button type="button" class="seg-btn" role="tab" data-sdui-tab="web" aria-selected="false">In-App Web Flows</button>
+              </div>
+            </div>
+
+            <div class="eng-panel" id="sdui-arch-panel">
+              <div class="arch-flow" id="sdui-arch-flow" aria-label="Architecture flow">
+                <div class="arch-node">
+                  <span class="arch-node-k">Backend</span>
+                  <span class="arch-node-v" id="arch-n1">Telephony &amp; Google Families</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">Contract</span>
+                  <span class="arch-node-v" id="arch-n2">Server-Driven Schema</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">iOS Client</span>
+                  <span class="arch-node-v" id="arch-n3">SwiftUI / UIKit Native Host</span>
+                </div>
+                <span class="arch-arrow" aria-hidden="true">&rarr;</span>
+                <div class="arch-node">
+                  <span class="arch-node-k">Shipped Surface</span>
+                  <span class="arch-node-v" id="arch-n4">Call Forwarding &amp; Family Sharing</span>
+                </div>
+              </div>
+              <p class="eng-note" id="sdui-arch-note">
+                Native server-driven screens deliver full iOS ergonomics and VoiceOver fidelity &mdash; integrating with Google&rsquo;s Telephony Platform for multi-number Call Forwarding and the Google Families platform for Family Location Sharing.
+              </p>
+            </div>
+          </article>
+
+          <!-- 02: Custom Interactive Views -->
+          <article class="eng-card reveal" aria-labelledby="eng-2-title">
+            <div>
+              <div class="demo-header-row">
+                <span class="demo-index">02</span>
+                <span class="demo-tag">Custom iOS Views</span>
+              </div>
+              <h3 class="demo-title" id="eng-2-title">Custom Interactive Map &amp; Overlay UI</h3>
+              <p class="demo-copy">
+                Moving beyond standard <code>UITableView</code> and <code>UICollectionView</code> screens &mdash; engineered the <strong>Families Location Sharing</strong> view with a modern <strong>Map UI and interactive overlays</strong>, coordinating live annotations, floating controls, and gesture handling.
+              </p>
+            </div>
+
+            <div class="eng-layers" role="list" aria-label="View hierarchy layers">
+              <div class="eng-layer" role="listitem">
+                <span class="mono eng-layer-num">L3</span>
+                <div>
+                  <div class="eng-layer-title">Interactive Floating Overlays</div>
+                  <div class="eng-layer-sub">Family member controls, status cards, and gesture-safe hit testing</div>
+                </div>
+              </div>
+              <div class="eng-layer" role="listitem">
+                <span class="mono eng-layer-num">L2</span>
+                <div>
+                  <div class="eng-layer-title">Live Member Annotations</div>
+                  <div class="eng-layer-sub">Dynamic pin clustering, selection states, and VoiceOver traits</div>
+                </div>
+              </div>
+              <div class="eng-layer" role="listitem">
+                <span class="mono eng-layer-num">L1</span>
+                <div>
+                  <div class="eng-layer-title">Modern Map Canvas</div>
+                  <div class="eng-layer-sub">Camera framing, dark mode map styling, and smooth pan/zoom</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: A/B Experiments on Google Fi -->
+          <article class="eng-card reveal" aria-labelledby="eng-3-title">
+            <div>
+              <div class="demo-header-row">
+                <span class="demo-index">03</span>
+                <span class="demo-tag">Experimentation</span>
+              </div>
+              <h3 class="demo-title" id="eng-3-title">Cross-Platform A/B Experiments</h3>
+              <p class="demo-copy">
+                Ran controlled <strong>A/B experiments on Google Fi</strong> (iOS &amp; Android) measuring user behavior and conversion impact across <strong>offers</strong>, <strong>referrals</strong>, and <strong>dynamic content ordering</strong> on the homepage.
+              </p>
+            </div>
+
+            <div style="display: grid; gap: 12px;">
+              <div class="segmented" role="tablist" aria-label="Experiment dimensions">
+                <button type="button" class="seg-btn" role="tab" data-exp-tab="offers" aria-selected="true">Offers</button>
+                <button type="button" class="seg-btn" role="tab" data-exp-tab="referrals" aria-selected="false">Referrals</button>
+                <button type="button" class="seg-btn" role="tab" data-exp-tab="ordering" aria-selected="false">Dynamic Ordering</button>
+              </div>
+              <div class="eng-exp-box" id="exp-detail-box">
+                <div class="eng-exp-title" id="exp-detail-title">Offer Placement &amp; Framing</div>
+                <p class="eng-exp-copy" id="exp-detail-copy">
+                  Evaluated how promotional offer modules rendered on the Google Fi homepage impacted engagement and eligibility discovery across iOS and Android cohorts.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Selected Impact (Public-Safe)
+         ================================================================ -->
+    <section class="section" id="impact" aria-labelledby="impact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">02 &middot; Selected Impact</div>
+            <h2 class="section-title" id="impact-title">Nine years shipping at Google scale.</h2>
+            <p class="section-desc">
+              Public-safe highlights across consumer mobile and web surfaces, focused on UI craft, cross-platform delivery, and accessibility.
+            </p>
+          </div>
+        </div>
+
+        <div class="impact-grid">
+          <!-- Google Fi (Featured 5-year flagship) -->
+          <article class="impact-card impact-featured reveal">
+            <div class="impact-head">
+              <div>
+                <div class="impact-org">Google Fi</div>
+                <div class="impact-role">Senior iOS / Software Engineer</div>
+              </div>
+              <span class="impact-years tabular">2021&ndash;2026</span>
+            </div>
+            <p class="impact-summary">
+              Owned end-to-end iOS UI craft, server-driven architecture, and cross-platform product delivery across the Google Fi app.
+            </p>
+            <ul class="impact-list impact-list-2col">
+              <li><strong>Conditional Call Forwarding (Full-Stack):</strong> Led development across iOS, Android, and Web on Google&rsquo;s Telephony Platform, uniquely enabling forwarding to multiple numbers simultaneously. <a class="ext-link" href="https://www.androidcentral.com/how-enable-call-forwarding-google-fi" target="_blank" rel="noopener noreferrer">Android Central &nearr;</a></li>
+              <li><strong>Family Features, Location Sharing &amp; Safety:</strong> Built Google Fi iOS family safety and location sharing features so Google Family members can share their location with each other. <a class="ext-link" href="https://support.google.com/fi/thread/157913230/share-your-location-with-family-in-the-fi-app?hl=en" target="_blank" rel="noopener noreferrer">Fi Support &nearr;</a> <a class="ext-link" href="https://safety.google/intl/en-GB_ca/products/" target="_blank" rel="noopener noreferrer">Google Safety &nearr;</a></li>
+              <li><strong>App-Wide UI &amp; Server-Driven Flows:</strong> Built shareable native components and server-driven UI flows across the entire app, plus implemented Dark Mode app-wide.</li>
+              <li><strong>Billing Tab &amp; AI Status Overview:</strong> Built the Billing tab allowing users to explore billing history alongside an AI overview of their current billing status. <a class="ext-link" href="https://www.phonearena.com/news/google-fi-is-using-ai-to-explain-your-bills-now-but-there-warning_id174560" target="_blank" rel="noopener noreferrer">PhoneArena &nearr;</a></li>
+              <li><strong>Homepage A/B Experimentation:</strong> Ran cross-platform (iOS and Android) A/B experiments studying user behavior across rendered homepage layouts.</li>
+              <li><strong>Bug &amp; Interrupt Triage Automation:</strong> Built AI-assisted triage tools referencing team documentation to accelerate customer bug and on-call interrupt resolution.</li>
+              <li><strong>iOS &amp; Xcode Migrations:</strong> Served as the go-to engineer for app-wide platform migrations including iOS SDK and Xcode version upgrades.</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">Swift</span>
+              <span class="chip">SwiftUI &amp; UIKit</span>
+              <span class="chip">Server-Driven UI</span>
+              <span class="chip">Location Sharing</span>
+              <span class="chip">Dark Mode</span>
+              <span class="chip">A/B Testing</span>
+              <span class="chip">iOS / Xcode Migrations</span>
+            </div>
+          </article>
+
+          <!-- Google Maps -->
+          <article class="impact-card reveal">
+            <div class="impact-head">
+              <div>
+                <div class="impact-org">Google Maps</div>
+                <div class="impact-role">Software Engineer</div>
+              </div>
+              <span class="impact-years tabular">2019&ndash;2021</span>
+            </div>
+            <p class="impact-summary">
+              Shipped consumer-facing local merchant features and supported core iOS app integration and App Store releases.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Local Offers on Maps:</strong> Built user-facing local offers features surfaced directly on Google Maps.</li>
+              <li><strong>After-Hours Messaging:</strong> Enabled businesses to stay in touch with customers even when closed.</li>
+              <li><strong>Maps Infra &amp; App Store Releases:</strong> Worked on the Maps Infra team integrating features into the main Google Maps iOS app and publishing releases to the App Store.</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">iOS Release Infra</span>
+              <span class="chip">Local Offers</span>
+              <span class="chip">Business Messaging</span>
+            </div>
+          </article>
+
+          <!-- YouTube Premium -->
+          <article class="impact-card reveal">
+            <div class="impact-head">
+              <div>
+                <div class="impact-org">YouTube Premium</div>
+                <div class="impact-role">Software Engineer</div>
+              </div>
+              <span class="impact-years tabular">2017&ndash;2019</span>
+            </div>
+            <p class="impact-summary">
+              Helped take initial subscription membership experiences from 0&rarr;1 across YouTube and YouTube Music.
+            </p>
+            <ul class="impact-list">
+              <li>Led client design and launch of initial membership features in close partnership with UX designers and product managers.</li>
+              <li>Improved subscription transparency and clarity for members across core consumer entry points.</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">0&rarr;1 Launch</span>
+              <span class="chip">Client UI</span>
+              <span class="chip">UX Partnership</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Prior Experience & Education -->
+        <div class="foundation-strip reveal">
+          <div class="foundation-card">
+            <div class="foundation-head">
+              <div class="foundation-title">Ericsson MediaRoom &middot; Software Engineer</div>
+              <div class="foundation-meta tabular">2014&ndash;2017 &middot; Santa Clara</div>
+            </div>
+            <p class="foundation-copy">
+              Built remote-driven interactive TV Guide and menu interfaces, persistent web-view architecture, audio-visual playback capabilities, fail-safe recovery mechanisms, and helped migrate the C# media platform from Windows to Linux.
+            </p>
+          </div>
+
+          <div class="foundation-card">
+            <div class="foundation-head">
+              <div class="foundation-title">Education</div>
+              <div class="foundation-meta">Foundations</div>
+            </div>
+            <ul class="edu-list">
+              <li><strong>M.S. Software Management</strong> &mdash; Carnegie Mellon University <span class="mono tabular">2014</span></li>
+              <li><strong>B.E. Computer Engineering</strong> &mdash; University of Pune <span class="mono tabular">2011</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         How I Work
+         ================================================================ -->
+    <section class="section" id="principles" aria-labelledby="principles-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">03 &middot; How I Work</div>
+            <h2 class="section-title" id="principles-title">Craft principles in practice.</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card reveal">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 2 7l10 5 10-5-10-5Z"></path>
+                <path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3 class="principle-title">Interactive prototypes over static mocks</h3>
+            <p class="principle-copy">
+              Motion, touch ergonomics, and edge states rarely survive a static screenshot. Building runnable prototypes early aligns UX, PM, and leadership around how a feature actually feels.
+            </p>
+          </article>
+
+          <article class="principle-card reveal">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="3"></rect>
+                <path d="M12 18h.01"></path>
+              </svg>
+            </div>
+            <h3 class="principle-title">Native feel across mobile &amp; web</h3>
+            <p class="principle-copy">
+              Grounded in Swift, SwiftUI, UIKit, and Objective-C &mdash; pairing true native polish with disciplined Server-Driven UI and tuned WKWebView bridges where shared delivery speeds teams up.
+            </p>
+          </article>
+
+          <article class="principle-card reveal">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2.2"></circle>
+                <path d="M5 9.5h14M12 9.5v5.5m0 0-3.5 6m3.5-6 3.5 6"></path>
+              </svg>
+            </div>
+            <h3 class="principle-title">Accessibility &amp; performance by default</h3>
+            <p class="principle-copy">
+              WCAG contrast, VoiceOver focus order, Dynamic Type reflow, dark mode parity, and perceived-latency budgets belong in the first build &mdash; never patched on after launch.
+            </p>
+          </article>
+        </div>
+
+        <div class="skills-band reveal" aria-label="Core technical stack">
+          <span class="skills-label">Core Stack</span>
+          <span class="chip">Swift</span>
+          <span class="chip">Objective-C</span>
+          <span class="chip">SwiftUI</span>
+          <span class="chip">UIKit</span>
+          <span class="chip">iOS SDK</span>
+          <span class="chip">Server-Driven UI</span>
+          <span class="chip">WKWebView Bridges</span>
+          <span class="chip">HTML / CSS / JS</span>
+          <span class="chip">Flutter &amp; Dart</span>
+          <span class="chip">WCAG &amp; VoiceOver</span>
+          <span class="chip">A/B Testing</span>
+          <span class="chip">REST / gRPC</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h2 class="footer-heading">Let&rsquo;s build something thoughtful.</h2>
+          <p class="footer-sub">Open to Senior iOS &amp; Product UI Engineering roles &middot; Relocating to Santa Clara, CA.</p>
+        </div>
+
+        <div class="footer-links">
+          <a class="btn btn-primary" href="./Sagar_Bhosale_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+          <a class="btn btn-glass" href="https://www.linkedin.com/in/sagarbhosale" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-glass" href="mailto:sagarbhosale019@gmail.com">Email</a>
+          <button type="button" class="btn btn-glass" data-copy-email>Copy email address</button>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span>&copy; 2026 Sagar Bhosale</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
